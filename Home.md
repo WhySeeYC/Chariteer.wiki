@@ -1,0 +1,1 @@
+Welcome to the Chariteer wiki! This is where we store our meeting motes. Please use it as a brain dump of all the ideas you would like to bring to Chariteer. Presentations and graphics can be stored here as well.
